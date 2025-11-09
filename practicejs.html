@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>User Info App</title>
+</head>
+<body>
+    <h1>Check the Pop-ups!</h1>
+
+    <script>
+        // Use the browser's native prompt() function (no require needed)
+        let username = prompt("Enter your full name:");
+        console.log(`Your name: ${username}`);
+
+        let userAge = prompt("Enter your age:");
+        console.log("Your age: " + userAge);
+
+        // Perform calculation
+        // Ensure userAge is treated as a number using the unary plus operator or Number()
+        let yearOfBirth = new Date().getFullYear() - (+userAge); 
+        console.log("Your year of birth is: " + yearOfBirth);
+
+        // Use the browser's native alert() function (uncommented from your original code)
+        alert("Your name is: " + username + "\nYour age is: " + userAge + "\nYour year of birth is: " + yearOfBirth);
+    </script>
+</body>
+</html>
